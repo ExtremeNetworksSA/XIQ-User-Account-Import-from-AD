@@ -33,7 +33,7 @@ AD_Filter = ""
 #XIQ MaxPageSize (max is 100)
 pageSize = 100
 
-## TOKEN permission needs - "user"
+## TOKEN permission needs - "account-user-list ","account-user-create "
 XIQ_API_token = ""
 
 
